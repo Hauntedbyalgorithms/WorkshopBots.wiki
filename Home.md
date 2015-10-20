@@ -14,4 +14,4 @@ Then with developer Loïc Horellou, we will learn different methods for programm
 - [https://github.com/lohic](https://github.com/lohic)
 
 #### Marie Lechner
-- [Articles dans Libération](http://www.liberation.fr/auteur/1990-marie-lechner)
+- [Her articles in Libération](http://www.liberation.fr/auteur/1990-marie-lechner)
