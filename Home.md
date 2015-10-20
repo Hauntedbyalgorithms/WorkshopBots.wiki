@@ -7,7 +7,7 @@ The workshop will begin with a presentation by researcher and journalist, Marie 
 
 Then with developer Loïc Horellou, we will learn different methods for programming and creating our own bots (software robots) while exploring quite a few new tools - Node.js, the Raspberry Pi, Express.io, the command line, etc.
 
-#### Jeff Guess (École Nationale Supérieure d'Arts Paris-Cergy)
+#### Jeff Guess
 - [www.guess.fr](http://www.guess.fr)
 - [www.mediamediums.net](http://www.mediamediums.net)
 - [www.pratiques-algorithmiques.net](http://www.pratiques-algorithmiques.net)
