@@ -11,6 +11,7 @@ Then with developer Loïc Horellou, we will learn different methods for programm
 
 #### Loïc Horellou
 - [http://www.loichorellou.net](http://www.loichorellou.net)
+- [https://github.com/lohic](https://github.com/lohic)
 
 #### Marie Lechner
 - [Articles dans Libération](http://www.liberation.fr/auteur/1990-marie-lechner)
