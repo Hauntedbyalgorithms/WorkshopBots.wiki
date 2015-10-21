@@ -18,24 +18,3 @@ Then with developer Loïc Horellou, we will learn different methods for programm
 
 #### Marie Lechner
 - [Articles in Libération](http://www.liberation.fr/auteur/1990-marie-lechner)
-
-
-Marie Lechner is a french journalist, she writes extensively about
-digital art and culture. She has worked for the newspaper Libération and
-as free lancer for Arte Creative,Magazine des cultures digitales (MCD),
-Le Monde. She is also a researcher in media archeology at PAMAL
-(Preservation & Art - Media Archaelogy Lab), at the Ecole supérieure des
-arts in Avignon.
-
-She has been organising conferences on web folklore at
-the Gaîté Lyrique and created a "Supertalk" called Le Wi-Fi : de
-l'Antiquité à nos jours.
-She co-curated the following shows: Speed Show#5 (Open internet) in
-Paris (2011), the Cacophony Society section in the Evil Clowns
-exhibition at the center for media art Hartware MedienKunstVerein in
-Dortmund (2014), and collaborated in Welcome to the future, at the
-Centre for digital cultures and technology (IMAL) in Brussels (2015).
-She is currently working on the project “Haunted by algorithms” directed
-by Jeff Guess and Gwenola Wagon, in charge of the Média Médiums research
-project, and is french curator for the european project Streaming Egos,
-on digital identities, launched by the Goethe Institut.
