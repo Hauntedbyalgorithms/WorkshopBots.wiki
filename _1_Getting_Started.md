@@ -39,4 +39,4 @@ A lot of the ideas for this workshop stem from discussions with [Anne Laforet](h
 - [Rita - Javascript/Nodejs](http://rednoise.org/rita)
 - [TextBlob - Python](http://textblob.readthedocs.org) - a simpler version of NLTK
 - [Pattern - Python](http://www.clips.ua.ac.be/pattern) - this includes a French Parser
-- [Stanford CoreNLP - Java](http://nlp.stanford.edu/software/corenlp.shtml) - This is a great library which is also ported in languages other than Java
+- [Stanford CoreNLP - Java](http://nlp.stanford.edu/software/corenlp.shtml) - This is a great library which is also ported in languages other than Java.
