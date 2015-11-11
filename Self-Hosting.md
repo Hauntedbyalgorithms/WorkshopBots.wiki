@@ -47,4 +47,4 @@ Pour cela il faut aller dans les réglages de [DNS](https://fr.wikipedia.org/wik
 Normalement en allant sur votre sous-domaine, votre site hébergé en local chez vous doit être visible.
 
 
-**PS : ** les adresse IP ont été changé par mesure de sécurité
+__PS :__ les adresse IP ont été changé par mesure de sécurité
